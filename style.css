@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 20px;
+}
+
+/* Glass Container */
+.glass-container {
+  width: 350px;
+  max-width: 90%;
+  padding: 25px 20px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: 0.3s ease;
+}
+
+/* Login Box */
+.login-box {
+  text-align: center;
+}
+
+/* Headings */
+h2 {
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+/* Form Layout */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Inputs */
+input {
+  padding: 12px;
+  margin-top: 15px;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  background: transparent;
+  color: #fff;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+input::placeholder {
+  color: #f1f1f1;
+}
+
+input:focus {
+  outline: none;
+  border-color: #ffffff;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+/* Options Section */
+.options {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #fff;
+}
+
+.options input {
+  margin-right: 5px;
+}
+
+.options a {
+  margin-left: auto;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.options a:hover {
+  text-decoration: underline;
+}
+
+/* Buttons */
+button {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  transform: translateY(-2px);
+}
+
+/* Paragraph Text */
+p {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #fff;
+}
+
+/* Error Messages */
+#error-message,
+#errorMsg {
+  color: #ff4d4d;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  h2 { font-size: 22px; }
+  input { font-size: 14px; }
+  button { font-size: 15px; }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+  .glass-container {
+    max-width: 95%;
+    padding: 18px;
+  }
+
+  h2 { font-size: 20px; }
+
+  input {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .options {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .options a {
+    margin-left: 0;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

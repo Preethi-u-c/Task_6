@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="glass-container">
+    <div class="login-box">
+      <h2 id="welcomeText">Welcome 🎉</h2>
+      <p>You have successfully logged in.</p>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <script>
+
+    // Check if user is logged in
+    const storedUsername = localStorage.getItem("username");
+
+    if (!storedUsername) {
+      // If no user, redirect to login
+      window.location.href = "login.html";
+    } else {
+      document.getElementById("welcomeText").innerText =
+        "Welcome " + storedUsername + " 🎉";
+    }
+
+    function logout() {
+      // Optional: clear login session
+      localStorage.removeItem("username");
+      window.location.href = "login.html";
+    }
+
+  </script>
+
+</body>
+</html>
